@@ -8,29 +8,6 @@ REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
 X-WR-TIMEZONE:Europe/London
 BEGIN:VEVENT
-SUMMARY:[REMOVED] Sherburn U10 Tigers vs Garforth Villa U10 White (Home)
-DTSTART:20261017T093000Z
-DTEND:20261017T110000Z
-DTSTAMP:20261021T114602Z
-UID:fa-fulltime-30603023-team-923241651@sherburn-u10-calendar
-SEQUENCE:1
-CATEGORIES:Football,Sherburn U10 Tigers
-DESCRIPTION:Opponent: Garforth Villa U10 White\nHome/Away: Home\nHome team
- : Sherburn White Rose Juniors U10 Tigers\nAway team: Garforth Villa U10 Wh
- ite\nCompetition: U10 Autumn Wembley\nFA fixture ID: 30603023\nSource: htt
- ps://fulltime.thefa.com/displayFixture.html?id=30603023
-LAST-MODIFIED:20261021T114602Z
-LOCATION:SHERBURN WHITE ROSE AMATEUR FOOTBALL CLUB #2
-STATUS:CANCELLED
-URL:https://fulltime.thefa.com/displayFixture.html?id=30603023
-X-FA-FIXTURE-ID:30603023
-X-FA-REMOVED-ON:2026-10-21
-X-FA-REMOVED-UNTIL:2026-11-20
-X-FA-SOURCE-HASH:def01c03ec4c4c705f1d8209b04f6ae4c5a7a6eea1e2b113db237e08b
- ac35dff
-X-FA-TEAM-ID:923241651
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:[REMOVED] Sherburn U10 Tigers at Crofton Juniors U10 Phoenix (Away
  )
 DTSTART:20261024T093000Z
@@ -119,6 +96,27 @@ URL:https://fulltime.thefa.com/displayFixture.html?id=31109766
 X-FA-FIXTURE-ID:31109766
 X-FA-SOURCE-HASH:8b69270115a9cbac8fb8b6f95e9dc27f9f9d1927758e24f6e3b341794
  b170e09
+X-FA-TEAM-ID:923241651
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sherburn U10 Tigers at Askern Miners U10 Green (Away)
+DTSTART:20261212T103000Z
+DTEND:20261212T120000Z
+DTSTAMP:20261121T191239Z
+UID:fa-fulltime-31109795-team-923241651@sherburn-u10-calendar
+SEQUENCE:0
+CATEGORIES:Football,Sherburn U10 Tigers
+DESCRIPTION:Opponent: Askern Miners U10 Green\nHome/Away: Away\nHome team:
+  Askern Miners U10 Green\nAway team: Sherburn White Rose Juniors U10 Tiger
+ s\nCompetition: U10 Winter Wembley\nFA fixture ID: 31109795\nSource: https
+ ://fulltime.thefa.com/displayFixture.html?id=31109795
+LAST-MODIFIED:20261121T191239Z
+LOCATION:Askern Miners U9 AMFC Green
+STATUS:CONFIRMED
+URL:https://fulltime.thefa.com/displayFixture.html?id=31109795
+X-FA-FIXTURE-ID:31109795
+X-FA-SOURCE-HASH:ef4e0be88923704be318bfd70c656879e6fdc59c320afc23d00a6b159
+ 5c5bb20
 X-FA-TEAM-ID:923241651
 END:VEVENT
 END:VCALENDAR

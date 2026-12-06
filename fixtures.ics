@@ -33,43 +33,24 @@ X-FA-SOURCE-HASH:6d7796a9128addbc4c47f9c22556b5f2b25e18ed48a9ea0d61cbec6d5
 X-FA-TEAM-ID:923241651
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Sherburn U10 Tigers vs Goole Town Tigers JFC U10 Black (Home)
-DTSTART:20261128T103000Z
-DTEND:20261128T120000Z
-DTSTAMP:20261026T125832Z
-UID:fa-fulltime-31109721-team-923241651@sherburn-u10-calendar
-SEQUENCE:0
-CATEGORIES:Football,Sherburn U10 Tigers
-DESCRIPTION:Opponent: Goole Town Tigers JFC U10 Black\nHome/Away: Home\nHo
- me team: Sherburn White Rose Juniors U10 Tigers\nAway team: Goole Town Tig
- ers JFC U10 Black\nCompetition: U10 Winter Wembley\nFA fixture ID: 3110972
- 1\nSource: https://fulltime.thefa.com/displayFixture.html?id=31109721
-LAST-MODIFIED:20261026T125832Z
-LOCATION:SHERBURN WHITE ROSE AMATEUR FOOTBALL CLUB #2
-STATUS:CONFIRMED
-URL:https://fulltime.thefa.com/displayFixture.html?id=31109721
-X-FA-FIXTURE-ID:31109721
-X-FA-SOURCE-HASH:f3a675c3a8df6e70507142e8c7a206baae7545fe225b16b0ce4888804
- 8c6e4aa
-X-FA-TEAM-ID:923241651
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Sherburn U10 Tigers vs Townville Allstars U10 (Home)
+SUMMARY:[REMOVED] Sherburn U10 Tigers vs Townville Allstars U10 (Home)
 DTSTART:20261205T103000Z
 DTEND:20261205T120000Z
-DTSTAMP:20261103T005627Z
+DTSTAMP:20261206T072751Z
 UID:fa-fulltime-31109766-team-923241651@sherburn-u10-calendar
-SEQUENCE:0
+SEQUENCE:1
 CATEGORIES:Football,Sherburn U10 Tigers
 DESCRIPTION:Opponent: Townville Allstars U10\nHome/Away: Home\nHome team: 
  Sherburn White Rose Juniors U10 Tigers\nAway team: Townville Allstars U10\
  nCompetition: U10 Winter Wembley\nFA fixture ID: 31109766\nSource: https:/
  /fulltime.thefa.com/displayFixture.html?id=31109766
-LAST-MODIFIED:20261103T005627Z
+LAST-MODIFIED:20261206T072751Z
 LOCATION:SHERBURN WHITE ROSE AMATEUR FOOTBALL CLUB #2
-STATUS:CONFIRMED
+STATUS:CANCELLED
 URL:https://fulltime.thefa.com/displayFixture.html?id=31109766
 X-FA-FIXTURE-ID:31109766
+X-FA-REMOVED-ON:2026-12-06
+X-FA-REMOVED-UNTIL:2027-01-05
 X-FA-SOURCE-HASH:8b69270115a9cbac8fb8b6f95e9dc27f9f9d1927758e24f6e3b341794
  b170e09
 X-FA-TEAM-ID:923241651
@@ -93,6 +74,48 @@ URL:https://fulltime.thefa.com/displayFixture.html?id=31109795
 X-FA-FIXTURE-ID:31109795
 X-FA-SOURCE-HASH:ef4e0be88923704be318bfd70c656879e6fdc59c320afc23d00a6b159
  5c5bb20
+X-FA-TEAM-ID:923241651
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sherburn U10 Tigers vs Snaith Juniors U9 Tornadoes (Home)
+DTSTART:20261219T103000Z
+DTEND:20261219T120000Z
+DTSTAMP:20261206T072751Z
+UID:fa-fulltime-31109845-team-923241651@sherburn-u10-calendar
+SEQUENCE:0
+CATEGORIES:Football,Sherburn U10 Tigers
+DESCRIPTION:Opponent: Snaith Juniors U9 Tornadoes\nHome/Away: Home\nHome t
+ eam: Sherburn White Rose Juniors U10 Tigers\nAway team: Snaith Juniors U9 
+ Tornadoes\nCompetition: U10 Winter Wembley\nFA fixture ID: 31109845\nSourc
+ e: https://fulltime.thefa.com/displayFixture.html?id=31109845
+LAST-MODIFIED:20261206T072751Z
+LOCATION:SHERBURN WHITE ROSE AMATEUR FOOTBALL CLUB #2
+STATUS:CONFIRMED
+URL:https://fulltime.thefa.com/displayFixture.html?id=31109845
+X-FA-FIXTURE-ID:31109845
+X-FA-SOURCE-HASH:7863507f6db97c6c59cab18a1d8df8149a254db8fd52290cbdfde77c4
+ 4e8dad9
+X-FA-TEAM-ID:923241651
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sherburn U10 Tigers at Crofton Juniors U10 Phoenix (Away)
+DTSTART:20270109T103000Z
+DTEND:20270109T120000Z
+DTSTAMP:20261206T072751Z
+UID:fa-fulltime-31109858-team-923241651@sherburn-u10-calendar
+SEQUENCE:0
+CATEGORIES:Football,Sherburn U10 Tigers
+DESCRIPTION:Opponent: Crofton Juniors U10 Phoenix\nHome/Away: Away\nHome t
+ eam: Crofton Juniors U10 Phoenix\nAway team: Sherburn White Rose Juniors U
+ 10 Tigers\nCompetition: U10 Winter Wembley\nFA fixture ID: 31109858\nSourc
+ e: https://fulltime.thefa.com/displayFixture.html?id=31109858
+LAST-MODIFIED:20261206T072751Z
+LOCATION:Crofton Juniors U9 Phoenix
+STATUS:CONFIRMED
+URL:https://fulltime.thefa.com/displayFixture.html?id=31109858
+X-FA-FIXTURE-ID:31109858
+X-FA-SOURCE-HASH:965881643df40d6cae1196df07977dd912490a1657113a82cd988e304
+ 1e9f8f5
 X-FA-TEAM-ID:923241651
 END:VEVENT
 END:VCALENDAR
